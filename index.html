@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Embry: your assistant, on your computer</title>
+<meta name="description" content="Embry is a personal assistant that lives on your Windows PC. Talk to it, and it remembers, reminds, writes, designs and researches for you. Everything it learns about you stays on your PC.">
+<link rel="icon" href="embry.png">
+<style>
+  :root { --bg:#FBF7F2; --surface:#FFFFFF; --surface2:#F4ECE3; --line:#E7DACB; --text:#231C17; --muted:#6E5F52; --ember:#B8461A; --ember2:#F08A3C; --grad2:#D0611F; --ink:#FFFFFF; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16120F; --surface:#1F1915; --surface2:#2A221C; --line:#3A2F27; --text:#F4ECE4; --muted:#A8988A; --ember:#FF7A3D; --ember2:#FFB36B; --grad2:#FFB36B; --ink:#1B0E06; }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.6 "Segoe UI", system-ui, sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:48px 20px 40px; }
+  a { color:var(--ember); }
+  header { display:flex; align-items:center; gap:14px; }
+  header img { width:52px; height:52px; }
+  .brand { font-size:1.5rem; font-weight:700; margin:0; }
+  .hero { padding:56px 0 40px; max-width:720px; }
+  .hero h1 { font-size:clamp(2.2rem, 5vw, 3.3rem); line-height:1.1; margin:0 0 18px; letter-spacing:-.02em; }
+  .hero h1 span { background:linear-gradient(90deg, var(--ember), var(--grad2)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .hero p { font-size:1.2rem; color:var(--muted); margin:0 0 28px; }
+  .btn { display:inline-block; background:var(--ember); color:var(--ink); text-decoration:none; font-weight:600;
+         padding:14px 26px; border-radius:10px; font-size:1.05rem; }
+  .btn:focus-visible, a:focus-visible { outline:3px solid var(--text); outline-offset:3px; }
+  .btn.ghost { background:transparent; color:var(--text); border:1px solid var(--line); margin-left:8px; }
+  .small { color:var(--muted); font-size:.9rem; margin-top:12px; }
+  .pillars { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:14px; margin:8px 0 0; }
+  .pillar { border-left:3px solid var(--ember); padding:4px 0 4px 14px; }
+  .pillar b { display:block; font-size:1.05rem; }
+  .pillar span { color:var(--muted); font-size:.95rem; }
+  h2 { font-size:1.7rem; margin:72px 0 8px; letter-spacing:-.01em; }
+  .sub { color:var(--muted); margin:0 0 24px; max-width:680px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(270px, 1fr)); gap:16px; }
+  .card { background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:20px; }
+  .grid.pairs { grid-template-columns:repeat(auto-fit, minmax(340px, 1fr)); }
+  .card h3 { margin:0 0 6px; font-size:1.08rem; }
+  .card p { margin:0; color:var(--muted); font-size:.95rem; }
+  .card .ico { font-size:1.5rem; line-height:1; margin-bottom:10px; display:block; }
+  .story { background:var(--surface2); border-radius:16px; padding:28px; max-width:760px; }
+  .story p { margin:0 0 14px; }
+  .story p:last-child { margin:0; }
+  .story .by { color:var(--muted); font-size:.95rem; }
+  .get { background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:28px; margin-top:16px; }
+  .meta { color:var(--muted); font-size:.9rem; margin:14px 0 0; }
+  code { font:.8rem ui-monospace, Consolas, monospace; word-break:break-all; }
+  ul { padding-left:1.2em; margin:0; }
+  li { margin:6px 0; }
+  .two { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:28px; }
+  .two h3 { margin:0 0 8px; }
+  .beta { border-left:3px solid var(--ember); padding:2px 0 2px 12px; margin:0 0 18px; font-size:.95rem; }
+  .beta a { color:inherit; }
+  .beta ol { margin:8px 0 0; padding-left:1.3em; }
+  .beta li { margin:4px 0; }
+  .banner { background:var(--surface2); border:1px solid var(--line); border-radius:10px; padding:12px 16px; margin-top:18px; font-size:.95rem; }
+  footer { color:var(--muted); font-size:.85rem; margin-top:64px; border-top:1px solid var(--line); padding-top:16px; }
+  footer a { color:inherit; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="embry.png" alt="">
+    <p class="brand">Embry</p>
+  </header>
+
+  <section class="hero">
+    <h1>A personal assistant that <span>lives on your PC</span>, not in someone else's cloud.</h1>
+    <p>Talk to Embry like you'd talk to a helper sitting next to you. It remembers what matters to you,
+      reminds you out loud, writes your documents, makes your flyers, drafts your contracts and does the
+      research while you get on with your day. And everything it learns about you stays on your computer.</p>
+    <a class="btn" href="#download">Download Embry for Windows</a>
+    <a class="btn ghost" href="#features">See what it does</a>
+    <p class="small">Windows 10 and 11 · no account to create · no administrator rights needed</p>
+    <p class="banner"><strong>Testers only, for now.</strong> This beta isn't signed with a Windows publisher certificate yet, so Windows will warn you before it installs. <a href="#download">Here's how to get past the warning</a>.</p>
+  </section>
+
+  <div class="pillars">
+    <div class="pillar"><b>Yours</b><span>No account, no cloud copy of you. Your memory lives in your own Windows folder.</span></div>
+    <div class="pillar"><b>Useful from day one</b><span>Reminders, memory, writing and research work the moment it's set up.</span></div>
+    <div class="pillar"><b>Never acts behind your back</b><span>Anything that leaves your PC waits for your yes.</span></div>
+  </div>
+
+  <h2 id="features">What Embry does</h2>
+  <p class="sub">One app for the everyday things you'd hand to an assistant, if you had one.</p>
+  <div class="grid">
+    <div class="card"><span class="ico" aria-hidden="true">🎙️</span><h3>Talk to it, and it talks back</h3>
+      <p>Say "Hey Embry" or type. It answers out loud in a natural voice, and it hears you on your own PC: your voice isn't uploaded.</p></div>
+    <div class="card"><span class="ico" aria-hidden="true">🧠</span><h3>Remembers what matters</h3>
+      <p>Your people, your plans, your preferences. Embry keeps what you tell it apart from what it only guessed, and you can see and edit all of it.</p></div>
+    <div class="card"><span class="ico" aria-hidden="true">⏰</span><h3>Reminds you, out loud</h3>
+      <p>"Remind me to call the landlord at 4." At 4, Embry says it, even with the window closed.</p></div>
+    <div class="card"><span class="ico" aria-hidden="true">☀️</span><h3>Today, at a glance</h3>
+      <p>What's due, what's waiting on you and what changed, in one calm view, so nothing slips. Quiet hours keep the evenings yours.</p></div>
+    <div class="card"><span class="ico" aria-hidden="true">📄</span><h3>Reads your documents</h3>
+      <p>Hand it a lease, a manual or a report and ask questions in plain words. It searches everything you've given it and answers from the document itself.</p></div>
+    <div class="card"><span class="ico" aria-hidden="true">🎨</span><h3>Makes flyers and posters</h3>
+      <p>Describe the event and get a design. Embry won't invent a date, price or address you never gave it.</p></div>
+    <div class="card"><span class="ico" aria-hidden="true">✍️</span><h3>Drafts contracts</h3>
+      <p>Rental agreements, service agreements and more, built only from the terms you state, ready for your review.</p></div>
+    <div class="card"><span class="ico" aria-hidden="true">🔎</span><h3>Does the research for you</h3>
+      <p>Give it a longer job ("compare these three suppliers") and it works in the background, then brings you the results.</p></div>
+    <div class="card"><span class="ico" aria-hidden="true">🔁</span><h3>Routines</h3>
+      <p>Things that should happen every morning, every Friday or every month, handled on schedule.</p></div>
+    <div class="card"><span class="ico" aria-hidden="true">🗂️</span><h3>Boards for your plans</h3>
+      <p>Lay out goals and projects on boards that Embry can read and help you keep up to date.</p></div>
+    <div class="card"><span class="ico" aria-hidden="true">📬</span><h3>Your mail and calendar</h3>
+      <p>Optionally connect Gmail and Google Calendar, read-only, so Embry can answer "what's on Thursday?" and "did the plumber write back?"</p></div>
+    <div class="card"><span class="ico" aria-hidden="true">✨</span><h3>Make it yours</h3>
+      <p>Rename it, pick its voice and tell it how to talk to you. It can learn new skills, but only ones you approve.</p></div>
+  </div>
+
+  <h2>Why Embry is different</h2>
+  <p class="sub">Most assistants keep your life on their servers and decide for you what they can do. Embry is built the other way round.</p>
+  <div class="grid pairs">
+    <div class="card"><h3>Your life stays on your PC</h3>
+      <p>Memory, documents, reminders and your voice are stored in your own Windows folder, never in an Embry cloud. There isn't one.</p></div>
+    <div class="card"><h3>You pick the brain</h3>
+      <p>Use your own Claude, ChatGPT or Gemini key, or run a free model on your own PC with Ollama. You're never locked into one AI company.</p></div>
+    <div class="card"><h3>Nothing consequential without your yes</h3>
+      <p>Sending, sharing, paying, deleting: Embry asks first, every time. That rule is enforced by the app, not left to the AI.</p></div>
+    <div class="card"><h3>Honest by design</h3>
+      <p>It labels guesses as guesses, won't fill a flyer or contract with numbers you never gave it, and strips passwords and keys from anything it sends.</p></div>
+  </div>
+
+  <h2>Who made Embry, and why</h2>
+  <div class="story">
+    <p>Embry is made by <b>Caleb Lara</b> of <b>Elevate El Paso</b>.</p>
+    <p>It started from a simple idea: everyone deserves a capable assistant that is truly <i>theirs</i>.
+      Not a chatbot that forgets you between visits, and not a service that keeps your life on its servers,
+      but a helper that lives on your own computer, learns what matters to you and keeps it there.</p>
+    <p>So Embry is built on a few promises it doesn't bend on. It's private by default. It's useful from
+      the first day. You choose which AI powers it and pay that company directly, with no middleman. And it
+      never does anything that matters without asking you first.</p>
+    <p>It's built for real people with real lists: the small-business owner opening a shop on Saturday,
+      the landlord writing a fair lease, the family keeping track of a busy week.</p>
+    <p class="by">Embry is in beta. Every tester's report shapes the next version.</p>
+  </div>
+
+  <h2 id="download">Get Embry</h2>
+  <section class="get" aria-label="Download">
+    <div class="beta"><p style="margin:0"><strong>Beta for invited testers.</strong> Embry doesn't have its Windows publisher signature yet (that comes once testing is done), so Windows treats it as an unknown app and warns you. That's expected. To install it:</p>
+<ol>
+<li><strong>If your browser says the file "isn't commonly downloaded":</strong> choose <em>Keep</em>. In Edge, open the <em>&hellip;</em> menu on the download, choose <em>Keep</em>, then <em>Show more</em>, then <em>Keep anyway</em>.</li>
+<li><strong>When Windows says "Windows protected your PC":</strong> choose <em>More info</em>, then <em>Run anyway</em>.</li>
+<li><strong>If Windows blocks it with no "Run anyway" button,</strong> Smart App Control is on (<em>Windows Security &rarr; App &amp; browser control</em>). It blocks unsigned apps with no way past it, and switching it off lowers your PC's protection, so please leave it on. Tell whoever invited you instead; you'll get Embry once it's signed.</li>
+</ol>
+<p style="margin:8px 0 0"><a href="https://github.com/hclara23/embry-releases/releases/tag/v0.3.2">What to try, and what to tell us</a>.</p></div>
+    <a class="btn" href="https://github.com/hclara23/embry-releases/releases/download/v0.3.2/Embry-Setup-0.3.2.exe" download>Download Embry 0.3.2 for Windows</a>
+    <p class="meta">529 MB · Windows 10 (version 1809 or later) or Windows 11, 64-bit · no administrator rights needed<br>
+      Released 2026-12-10 · SHA-256 <code>d29fee41e630f049ffde3a0e72798845ebae1d2fe36c076055ded8c121ce1362</code></p>
+  </section>
+
+  <div class="two" style="margin-top:40px">
+    <div>
+      <h3>What you need</h3>
+      <ul>
+        <li>About 1 GB of free disk space, plus room for what Embry makes for you.</li>
+        <li>A brain for Embry: your own key for Claude, ChatGPT or Gemini, or a free model on your PC with
+          <a href="https://ollama.com/download">Ollama</a> (8 GB of memory or more recommended).</li>
+        <li>Optional extras, offered in Settings when you want them: editable designs and contract signing need Docker Desktop.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Your data</h3>
+      <ul>
+        <li>Your memory, documents, reminders and voice stay in your own Windows folder. Embry has no account and no cloud copy of you.</li>
+        <li>When you use a cloud brain, what you ask goes to that company under your own key. Your key goes only to the company it belongs to, and Embry removes passwords and other keys from anything it sends.</li>
+        <li>Anything Embry does outside your PC (sending, sharing, paying, deleting) waits for your yes.</li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>
+    Embry is made by Caleb Lara · Elevate El Paso. Embry 0.3.2
+  </footer>
+</main>
+</body>
+</html>
